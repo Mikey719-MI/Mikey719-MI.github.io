@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春临溪 · chunlinxi</title>
+<meta name="description" content="春临溪：数据整理、文档排版、AI 视频与网页小工具。邯郸。">
+<style>
+  :root{
+    --ink:#1d2a26; --muted:#5c6f68; --paper:#f7f5ef; --card:#fffdf8;
+    --stream:#2e7d6b; --stream-soft:#dcebe4; --sand:#e8dfc9; --line:#ddd6c4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px 72px}
+  header{padding:84px 0 40px;position:relative}
+  .kicker{letter-spacing:.35em;font-size:13px;color:var(--stream);margin:0 0 14px}
+  h1{font-size:clamp(44px,9vw,76px);margin:0;line-height:1.15;font-weight:700}
+  h1 .en{display:block;font-size:clamp(16px,3vw,20px);letter-spacing:.45em;
+    color:var(--muted);font-weight:400;margin-top:14px;text-transform:uppercase}
+  .lede{font-size:19px;color:var(--muted);max-width:34em;margin:28px 0 0}
+  .stream{height:54px;margin:36px 0 0;opacity:.9}
+  h2{font-size:15px;letter-spacing:.3em;color:var(--stream);margin:56px 0 18px;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .price{color:var(--stream);font-weight:700}
+  a.card{display:block;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+  a.card:hover{border-color:var(--stream);transform:translateY(-2px)}
+  .tag{display:inline-block;background:var(--stream-soft);color:var(--stream);
+    border-radius:999px;padding:1px 10px;font-size:12px;margin-bottom:10px}
+  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:14px}
+  footer a{color:var(--stream)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">邯郸 · HANDAN</p>
+    <h1>春临溪<span class="en">Chunlinxi</span></h1>
+    <p class="lede">把杂乱的数据理顺，把想法做成看得见的东西。数据整理、文档排版，也做 AI 视频和网页小工具。</p>
+    <svg class="stream" viewBox="0 0 880 54" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,30 C140,6 260,50 400,28 S680,4 880,26" fill="none" stroke="#2e7d6b" stroke-width="2.5"/>
+      <path d="M0,42 C160,20 300,58 460,38 S700,16 880,38" fill="none" stroke="#9fc4b6" stroke-width="2"/>
+    </svg>
+  </header>
+
+  <h2>可以找我做</h2>
+  <div class="grid">
+    <div class="card"><h3>聊天记录 / 截图转 Excel</h3>
+      <p>截图、聊天记录里的名单、订单、报价，整理成能直接用的表格。<span class="price">¥15 起</span></p></div>
+    <div class="card"><h3>Excel 数据整理</h3>
+      <p>名单清洗、去重合并、多表汇总，乱表变整表。<span class="price">¥30 起</span></p></div>
+    <div class="card"><h3>简历优化</h3>
+      <p>按目标岗位重写经历、排版成稿。<span class="price">¥39</span></p></div>
+    <div class="card"><h3>PPT 代做 · 文档排版</h3>
+      <p>汇报 PPT、标书与长文档排版。<span class="price">¥99 起</span></p></div>
+  </div>
+  <p style="color:var(--muted);font-size:15px">以上服务已上架闲鱼；也可以抖音私信「春临溪」说明需求，先评估再报价。</p>
+
+  <h2>做过的东西</h2>
+  <div class="grid">
+    <a class="card" href="https://www.youtube.com/watch?v=_z7AD0e5kbs">
+      <span class="tag">动画短片</span>
+      <h3>Stick Couple · How We Met</h3>
+      <p>火柴人情侣喜剧第一集，英文配音、中英字幕。</p></a>
+    <a class="card" href="https://github.com/Mikey719-MI/qday-pass">
+      <span class="tag">开源项目</span>
+      <h3>Q-Day Pass</h3>
+      <p>为 QoreChain「Build Before Q-Day」黑客松做的参赛项目，代码在 GitHub。</p></a>
+    <div class="card">
+      <span class="tag">网页建模</span>
+      <h3>Pocket City · 邯郸与母校</h3>
+      <p>用真实地图数据做的手绘等距小城：丛台公园、石家庄职业技术学院长兴校区，可旋转缩放、四季切换。</p></div>
+    <div class="card">
+      <span class="tag">AI 短片</span>
+      <h3>悬疑短片练习</h3>
+      <p>《降噪》《慢半拍》等 60 秒悬疑短片，逐镜生成与剪辑。</p></div>
+  </div>
+
+  <footer>
+    春临溪 · chunlinxi.loc.cc<br>
+    抖音「春临溪」 · GitHub
+    <a href="https://github.com/Mikey719-MI">Mikey719-MI</a>
+  </footer>
+</div>
+</body>
+</html>
